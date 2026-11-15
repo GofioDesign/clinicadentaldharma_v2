@@ -1,4 +1,2 @@
 User-agent: *
-Disallow: /_plantilla-articulo/
-
-Sitemap: https://clinicadentaldharma.com/sitemap.xml
+Disallow: /

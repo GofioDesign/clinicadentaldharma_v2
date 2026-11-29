@@ -149,7 +149,7 @@ Cloudflare sirve `/tratamientos/` aunque los enlaces internos apunten a `tratami
 
 *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
 
-Mientras se prueba, la web se ve en `https://gofiodesign.github.io/clinicadentaldharma_v2/` (la página de error 404 solo se verá bien con el dominio propio).
+Mientras se prueba, la web se ve en `https://gofiodesign.github.io/clinicadentaldharma_v2/` (que redirige a `gofiodesign.eu/clinicadentaldharma_v2/`). Esa copia no sale en Google: un pequeño script junto al `<meta name="robots">` lo cambia a `noindex` en cualquier dirección que no sea `clinicadentaldharma.com`. No pongas `Disallow: /` en `robots.txt` para esto: en una subcarpeta Google no lo lee, y en el dominio propio dejaría la web entera fuera de Google (la página de error 404 solo se verá bien con el dominio propio).
 
 Para usar el dominio: en *Settings → Pages → Custom domain* escribe `clinicadentaldharma.com` (GitHub crea el archivo `CNAME`) y apunta el DNS del dominio a GitHub Pages. Marca *Enforce HTTPS* cuando esté disponible.
 
